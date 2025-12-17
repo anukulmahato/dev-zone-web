@@ -1,0 +1,45 @@
+.header_area {
+  box-shadow: 0px 7px 16px #d1d0d0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  img {
+    width: 200px;
+  }
+}
+
+.nav_menu ul {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  li a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 40px 0px;
+    color: #000;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+  }
+  li a:hover {
+    color: #eb4963;
+  }
+  a .live_class {
+    background: #eb4963;
+    transition: all 0.3s;
+    color: #fff;
+    padding: 5px 7px;
+    border-radius: 5px;
+  }
+  li a:hover .live_class {
+    color: #fff !important;
+    transition: all 0.3s;
+  }
+}

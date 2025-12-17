@@ -1,0 +1,53 @@
+.topbar_area {
+  width: 100%;
+  background-color: #232323;
+  color: #a1a1a1;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tb_left {
+  display: flex;
+  align-items: center;
+  i {
+    color: #eb4963;
+    padding-right: 7px;
+  }
+  .l_icon_box {
+    padding-right: 30px;
+    border-right: 1px solid #a1a1a1;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+  .r_icon_box {
+    padding-left: 30px;
+  }
+}
+
+.tb_right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  .icon_box i {
+    color: #eb4963;
+    padding-right: 7px;
+  }
+  .sc_button button {
+    padding: 15px 20px;
+    border: none;
+    background: #eb4963;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    i {
+      font-size: 20px;
+    }
+  }
+}

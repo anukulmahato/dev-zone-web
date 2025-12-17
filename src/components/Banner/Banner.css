@@ -1,0 +1,72 @@
+.hero_section {
+  background: #eaf0f2;
+  height: 90vh;
+  .banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .benner_left {
+      width: 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+      h2 {
+        font-size: 70px;
+        font-weight: 900;
+        line-height: 80px;
+      }
+      p {
+        font-size: 20px;
+        font-weight: 400;
+        width: 250px;
+        color: rgb(58, 58, 58);
+        line-height: 32px;
+      }
+      button {
+        background: #eb4963;
+        border: none;
+        border-radius: 5px;
+        font-size: 18px;
+        color: #fff;
+        padding: 20px 30px;
+        width: 205px;
+      }
+    }
+    .banner_right {
+      position: relative;
+      img {
+        width: 500px;
+      }
+      .student_area {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0px 2px 5px #afafaf;
+        background: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        position: absolute;
+        left: -160px;
+        bottom: 50px;
+        .s_left {
+          h2 {
+            font-size: 20px;
+            font-weight: 700;
+          }
+        }
+        .s_right {
+          h2 {
+            font-size: 16px;
+            font-weight: 500;
+            span {
+              color: #eb4963;
+            }
+          }
+        }
+        img {
+          width: 200px;
+        }
+      }
+    }
+  }
+}
